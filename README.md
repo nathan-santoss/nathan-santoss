@@ -36,7 +36,6 @@
 ### 📊 Status de Estudo & Contribuição
 - 🔭 Atualmente aprofundando em **Modelagem de Bancos de Dados Relacionais**.
 - 🌱 Praticando arquitetura de sistemas com **ASP.NET Core**.
-- 💬 Pergunte-me sobre: Projetos de energia, SQL e automações desktop com Electron.
 
 ---
 
@@ -51,5 +50,3 @@
 </div>
 
 <br />
-
-> "A tecnologia é apenas uma ferramenta. No final, o que importa são os problemas que resolvemos e os projetos que entregamos."
