@@ -10,7 +10,7 @@
 ### 👨‍💻 Sobre Mim
 - 💼 **Analista de Projetos** na Neoenergia (CELPE).
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no SENAC RN.
-- 📍 Baseado em **Natal, RN - Brasil** ☀️.
+- 📍 Morando em **Natal, RN - Brasil** ☀️.
 - 🗣️ Idiomas: Português (Nativo) e Inglês (Intermediário).
 - 🎯 Focado em construir soluções robustas com .NET e Ecossistema JavaScript.
 
